@@ -1,0 +1,22 @@
+# environment, models, data, third-party code
+env/
+.cache/
+data/
+DM-Count/
+checkpoints/
+
+# regenerated outputs
+results/nav/density/
+results/nav/seg/
+results/nav/overlays/
+results/nav/human_rating/
+
+# unused
+nav/demo.py
+*.zip
+
+# python junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.npy
